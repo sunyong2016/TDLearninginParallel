@@ -1,2 +1,2 @@
-# FedTDLearning
-Federated TDLearning
+# TDLearninginParallel
+TDLearning in Parallel
